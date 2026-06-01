@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Remplace ton bloc quote-box par celui-ci -->
+<div class="quote-box" onclick="setRandomQuote()">
+    <div class="quote-title">CITATION DU JOUR</div>
+    <div id="quote"></div> <!-- Vide ici pour éviter le texte de chargement -->
+</div>
+
+    <div class="search-wrapper">
+        <input type="text" id="cityInput" placeholder="Rechercher une ville..." oninput="getSuggestions(this.value)">
+        <ul id="suggestions"></ul>
+    </div>
+
+    <div class="weather-card">
+        <div id="icon" class="icon"><i class="fas fa-spinner fa-spin"></i></div>
+        <div class="temp"><span id="temp">--</span>°C</div>
+        <div id="cityName" class="city-name">Chargement...</div>
+        <i class="far fa-star fav-star" id="favStar" onclick="toggleFav()"></i>
+        <div class="details">
+            <div class="row">HUMIDITÉ <span class="val" id="hum">--%</span></div>
+            <div class="row">VENT <span class="val" id="wind">-- km/h</span></div>
+        </div>
+    </div>
+
+    <div class="side-panel">
+        <div class="dropdown">
+            <h4 onclick="toggleSection('favList')"><i class="fas fa-chevron-right"></i> FAVORIS</h4>
+            <div id="favList" class="hidden"></div>
+        </div>
+        <div class="dropdown">
+            <h4 onclick="toggleSection('histList')"><i class="fas fa-chevron-right"></i> HISTORIQUE</h4>
+            <div id="histList" class="hidden"></div>
+        </div>
+    </div>
+
+    <script src="script.js?v=2"></script> 
+<!-- Le "?v=2" force le navigateur à ignorer l'ancien fichier -->
+</body>
+<body>
+    <div class="top-center">
+        <div id="clock">00:00</div>
+    </div>
+
+    <div class="quote-box" onclick="setRandomQuote()">
+        <div class="quote-title">CITATION DU JOUR</div>
+        <div id="quote">"Chargement..."</div>
+    </div>
+</html>

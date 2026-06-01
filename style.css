@@ -1,0 +1,27 @@
+body { margin: 0; height: 100vh; background: url('fond.png') center/cover fixed; color: white; font-family: 'Segoe UI', sans-serif; overflow: hidden; }
+
+.quote-box { position: absolute; top: 20px; left: 20px; color: white; width: 300px; cursor: pointer; }
+.quote-title { font-size: 10px; letter-spacing: 3px; color: #76b900; margin-bottom: 8px; }
+#quote { font-size: 14px; font-style: italic; line-height: 1.4; opacity: 0.9; }
+
+.search-wrapper { position: absolute; top: 20px; right: 20px; width: 300px; }
+#cityInput { width: 100%; background: rgba(0,0,0,0.6); border: 1px solid #76b900; color: white; padding: 12px; border-radius: 25px; outline: none; }
+#suggestions { position: absolute; top: 50px; width: 100%; background: rgba(0,0,0,0.9); list-style: none; padding: 0; border-radius: 10px; display: none; }
+#suggestions li { padding: 10px; cursor: pointer; border-bottom: 1px solid #333; }
+#suggestions li:hover { background: #76b900; }
+
+.weather-card { background: rgba(0,0,0,0.6); backdrop-filter: blur(15px); padding: 30px; border-radius: 20px; width: 300px; position: absolute; left: 20px; bottom: 20px; border-left: 5px solid #76b900; }
+.temp { font-size: 60px; font-weight: bold; }
+.city-name { font-size: 22px; margin-bottom: 10px; }
+.icon { font-size: 40px; color: #76b900; margin-bottom: 10px; }
+.fav-star { cursor: pointer; color: gold; font-size: 20px; margin: 10px 0; }
+
+.side-panel { position: absolute; right: 20px; bottom: 20px; width: 200px; background: rgba(0,0,0,0.6); backdrop-filter: blur(10px); padding: 20px; border-radius: 15px; }
+.dropdown h4 { cursor: pointer; color: #76b900; font-size: 12px; letter-spacing: 2px; margin-top: 15px; }
+.hidden { display: none; }
+.list-item { cursor: pointer; padding: 5px 0; color: #ccc; }
+.list-item:hover { color: #76b900; }
+.row { display: flex; justify-content: space-between; margin-top: 10px; }
+.val { color: #76b900; font-weight: bold; }
+.top-center { position: absolute; top: 20px; left: 50%; transform: translateX(-50%); color: white; text-align: center; }
+#clock { font-size: 40px; letter-spacing: 5px; font-weight: 300; }
